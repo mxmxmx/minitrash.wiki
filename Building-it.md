@@ -3,7 +3,7 @@
 
 top side:
 
-w/ codec, ADP150 regulator, op amps. 
+w/ codec, ADP150 regulator, op amps, SPI flash (optional). 
 
 regulator note the pad labelled "zero*" -- nothing goes there!
 
