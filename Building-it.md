@@ -4,7 +4,7 @@
 
 top side:
 
-w/ SPI flash (optional), ADP150 regulator, codec, op amps. 
+w/ SPI flash (optional), ADP150 regulator, codec, op amps (†). 
 
 ![](https://farm1.staticflickr.com/304/18296010943_a61708a82e_b.jpg)
 
@@ -23,3 +23,10 @@ note (2): the 1206 pads should really be 1uF, not 100n (as labelled on the silks
 ![](https://farm1.staticflickr.com/549/18890377856_aa5c40ea83_c.jpg)
 
 
+### **notes:**
+
+(†) resistors labelled "fb" (feedback) and "gnd" ("ground"):
+
+- the op amp labelled "in" is the standard inverting configuration; it serves as an attenuator. as per BOM, "fb" should be 27k.
+
+- the op amp labelled "out" is the standard non-inverting configuration; it serves an an amplifier. as per BOM, "fb" should be 27k, "gnd" 5k6.
