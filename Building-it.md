@@ -17,9 +17,9 @@ w/ teensy, SD card socket, LM1117-5 (occluded by teensy)
 
 **control board:**
 
-note (1): the tact switches used aren't quite tall enough. don't try to push them all the way through but leave some clearance (a few mm) in between the pcb and the body of the switch -- not too much, the switches shouldn't push against the panel, of course.
+note (1): the tact switches used aren't quite tall enough. don't try to push them all the way through but leave some clearance (a few mm) in between the pcb and the body of the switch, as in the picture below -- not too much clearance, of course, the switches shouldn't push against the panel.
 
-note (2): the 1206 pads should really be 1uF, not 100n (as indicated on the silkscreen)
+note (2): the 1206 pads should really be 1uF, not 100n (as labelled on the silkscreen)
 
 ![](https://farm1.staticflickr.com/549/18890377856_aa5c40ea83_c.jpg)
 
