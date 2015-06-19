@@ -3,7 +3,7 @@
 
 top side:
 
-note the pad labelled "zero*" -- nothing goes here!
+note the pad labelled "zero*" -- nothing goes there!
 
 ![](https://farm1.staticflickr.com/304/18296010943_a61708a82e_b.jpg)
 
