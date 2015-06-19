@@ -1,11 +1,10 @@
 ### **core board:**
 
+**note the pad labelled "zero*" -- nothing needs to go there!**
 
 top side:
 
-w/ codec, ADP150 regulator, op amps, SPI flash (optional). 
-
-**note the pad labelled "zero*" -- nothing needs to go there!**
+w/ SPI flash (optional), ADP150 regulator, codec, op amps. 
 
 ![](https://farm1.staticflickr.com/304/18296010943_a61708a82e_b.jpg)
 
