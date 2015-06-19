@@ -3,6 +3,8 @@
 
 top side:
 
+note the pad labelled "zero*" -- nothing goes here!
+
 ![](https://farm1.staticflickr.com/304/18296010943_a61708a82e_b.jpg)
 
 bottom side: 
