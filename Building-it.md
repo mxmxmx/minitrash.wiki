@@ -23,6 +23,11 @@ note (2): the 1206 pads should really be 1uF, not 100n (as labelled on the silks
 ![](https://farm1.staticflickr.com/549/18890377856_aa5c40ea83_c.jpg)
 
 
+if you don't insist on illuminated tact switches, you could use regular tact switches (6x6mm), too:
+
+![](https://farm6.staticflickr.com/5498/18239812304_45771ef924_z.jpg)
+
+
 ### **notes:**
 
 (†) resistors labelled "fb" (feedback) and "gnd" ("ground"):
