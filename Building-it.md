@@ -2,7 +2,7 @@
 
 ###top side:
 
-- w/ SPI flash **OR** SPI RAM, ADP150 regulator, codec, op amps (†). 
+- w/ SPI flash **OR** SPI RAM (depending on what it is you want to do), ADP150 regulator, codec, op amps (†):
 
 ![](https://c2.staticflickr.com/2/1686/25512060853_022a4afc43_b.jpg)
 
@@ -10,7 +10,7 @@
 
 ###bottom side: 
 
-- w/ teensy (not shown), SD card socket (not shown), LM1117-5.
+- w/ teensy (not shown), SD card socket (not shown), LM1117-5:
 
 ![](https://c2.staticflickr.com/2/1579/25841824800_7dccdba938_b.jpg)
 
