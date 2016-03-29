@@ -32,3 +32,5 @@
 
 ![](https://c2.staticflickr.com/2/1719/26088924056_f7ba1de1ae_b.jpg)
 
+- re switches, the cathode is marked with a `-`.
+
