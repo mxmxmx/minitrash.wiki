@@ -24,11 +24,11 @@
 
 ## **control board:**
 
-- note: the tact switches used aren't **quite tall enough**. don't try to push them all the way through but leave some clearance (a few mm) in between the pcb and the body of the switch, as pictured below -- not too much clearance, of course, the switches shouldn't push against the panel:
-
-![](https://c2.staticflickr.com/2/1719/26088924056_f7ba1de1ae_b.jpg)
-
 - you can either normal the right input to the left input (shown in picture), or keep them separate (in that case, don't jumper `L -> R` but the pad that says `gnd`): 
 
 ![](https://c2.staticflickr.com/2/1553/26048511121_f2387dc24b_b.jpg)
+
+- note: the tact switches used aren't **quite tall enough**. don't try to push them all the way through but leave some clearance (a few mm) in between the pcb and the body of the switch, as pictured below -- not too much clearance, of course, the switches shouldn't push against the panel:
+
+![](https://c2.staticflickr.com/2/1719/26088924056_f7ba1de1ae_b.jpg)
 
