@@ -4,9 +4,9 @@
 
 top side:
 
-w/ SPI flash (optional), ADP150 regulator, codec, op amps (†). 
+w/ SPI flash **OR** SPI RAM, ADP150 regulator, codec, op amps (†). 
 
-![](https://farm1.staticflickr.com/304/18296010943_a61708a82e_b.jpg)
+![](https://c2.staticflickr.com/2/1686/25512060853_022a4afc43_b.jpg)
 
 bottom side: 
 
