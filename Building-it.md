@@ -2,11 +2,15 @@
 
 ###top side:
 
-- w/ SPI flash **OR** SPI RAM (depending on what it is you want to do), ADP150 regulator, codec, op amps (†):
+- w/ SPI flash **OR** SPI RAM (depending on what it is you want to do), ADP150 regulator, codec, op amps:
 
 ![](https://c2.staticflickr.com/2/1686/25512060853_022a4afc43_b.jpg)
 
 - **note the pad labelled "zero*" -- nothing needs to go there!**
+
+- the op amp labelled "in" is the standard inverting configuration; it serves as an attenuator. as per BOM, "fb" should be 27k.
+
+- the op amp labelled "out" is the standard non-inverting configuration; it serves an an amplifier. as per BOM, "fb" should be 27k, "gnd" 5k6.
 
 ###bottom side: 
 
@@ -28,10 +32,4 @@ if you don't insist on illuminated tact switches, you could use regular tact swi
 ![](https://farm6.staticflickr.com/5498/18239812304_45771ef924_z.jpg)
 
 
-### **notes:**
 
-(†) resistors labelled "fb" (feedback) and "gnd" ("ground"):
-
-- the op amp labelled "in" is the standard inverting configuration; it serves as an attenuator. as per BOM, "fb" should be 27k.
-
-- the op amp labelled "out" is the standard non-inverting configuration; it serves an an amplifier. as per BOM, "fb" should be 27k, "gnd" 5k6.
