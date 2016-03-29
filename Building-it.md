@@ -10,9 +10,9 @@ w/ SPI flash (optional), ADP150 regulator, codec, op amps (†).
 
 bottom side: 
 
-w/ teensy, SD card socket, LM1117-5 (occluded by teensy)
+w/ teensy (not shown), SD card socket (not shown), LM1117-5.
 
-![](https://farm1.staticflickr.com/272/18727332248_d706db60d5_c.jpg)
+![](https://c2.staticflickr.com/2/1579/25841824800_7dccdba938_b.jpg)
 
 ### **control board:**
 
