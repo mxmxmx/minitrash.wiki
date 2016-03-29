@@ -6,11 +6,13 @@
 
 ![](https://c2.staticflickr.com/2/1686/25512060853_022a4afc43_b.jpg)
 
-- **note the pad labelled "zero*" -- nothing needs to go there!**
+- **note the pad labelled `zero*` -- nothing needs to go there!**
 
-- the op amp labelled "in" is the standard inverting configuration; it serves as an attenuator. as per BOM, "fb" should be 27k.
+- the op amp labelled `in` is the standard inverting configuration; it serves as an attenuator. as per BOM, `fb` should be 27k.
 
-- the op amp labelled "out" is the standard non-inverting configuration; it serves an an amplifier. as per BOM, "fb" should be 27k, "gnd" 5k6.
+- the op amp labelled "out" is the standard non-inverting configuration; it serves an an amplifier. as per BOM, `fb` should be 27k, `gnd` 5k6.
+
+- the divider (= input bias voltage) should be formed by 47k and 30k, as shown in the picture. (not 10k/10k (as on the silkscreen))
 
 ###bottom side: 
 
