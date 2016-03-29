@@ -20,16 +20,15 @@
 
 ![](https://c2.staticflickr.com/2/1579/25841824800_7dccdba938_b.jpg)
 
+-  note: using LM4040-3 (or 2v5) is entirely optional. if used, the values of the input attenuator will need adjustment: ie, the effective range reduces to 0 - 3v0. to compensate, use 110k input resistors instead. the CV inputs are inverting op amps (on the very bottom), so 33/110 * 10V = 3.0V; ditto for lm4040-2v5 -- in this case, 30k and 120k would get you there (30/120 * 10V = 2.5V)
+
 ## **control board:**
 
-note (1): the tact switches used aren't quite tall enough. don't try to push them all the way through but leave some clearance (a few mm) in between the pcb and the body of the switch, as pictured below -- not too much clearance, of course, the switches shouldn't push against the panel.
+- note: the tact switches used aren't **quite tall enough**. don't try to push them all the way through but leave some clearance (a few mm) in between the pcb and the body of the switch, as pictured below -- not too much clearance, of course, the switches shouldn't push against the panel:
 
-![](https://farm1.staticflickr.com/549/18890377856_aa5c40ea83_c.jpg)
+![](https://c2.staticflickr.com/2/1719/26088924056_f7ba1de1ae_b.jpg)
 
+- you can either normal the right input to the left input (shown in picture), or keep them separate (in that case, don't jumper `L -> R` but the pad that says `gnd`): 
 
-if you don't insist on illuminated tact switches, you could use regular tact switches (6x6mm), too:
-
-![](https://farm6.staticflickr.com/5498/18239812304_45771ef924_z.jpg)
-
-
+![](https://c2.staticflickr.com/2/1553/26048511121_f2387dc24b_b.jpg)
 
