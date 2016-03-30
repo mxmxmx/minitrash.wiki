@@ -8,11 +8,13 @@
 
 - **note the pad labelled `zero*` -- nothing needs to go there!**
 
-- the op amp labelled `in` is the standard inverting configuration; it serves as an attenuator. as per BOM, `fb` should be 27k.
+- the op amp labelled `in` is the standard inverting configuration, offset by ~ 1.65V (= (27/100 + 1) * V_bias); it serves as an attenuator. as per BOM, `fb` should be 27k (thus gain = 27k/100k = 0.27). the inputs are DC coupled.
 
-- the op amp labelled `out` is the standard non-inverting configuration; it serves an an amplifier. as per BOM, `fb` should be 27k, `gnd` 5k6.
+- the divider (= input bias voltage) should be formed by 47k and 30k, **as shown in the picture**. (ie, ignore the values on the silkscreen). 
 
-- the divider (= input bias voltage) should be formed by 47k and 30k, **as shown in the picture**. (ie, ignore the values on the silkscreen)
+- the op amp labelled `out` is the standard non-inverting configuration; it serves an an amplifier. as per BOM, `fb` should be 27k, `gnd` 5k6. the outputs are AC-coupled.
+
+- the CV inputs (op amp near the bottom of the board) is the standard inverting configuration, too. in this case, input impedance: 100k; gain = 33k/100k. (and see note re AREF below).
 
 ###bottom side: 
 
@@ -20,7 +22,7 @@
 
 ![](https://c2.staticflickr.com/2/1579/25841824800_7dccdba938_b.jpg)
 
--  note: using LM4040-3 (or 2v5) is entirely optional. if used, the values of the input attenuator will need adjustment: ie, the effective range reduces to 0 - 3v0. to compensate, use 110k input resistors instead. the CV inputs are inverting op amps (on the very bottom), so 33/110 * 10V = 3.0V; ditto for lm4040-2v5 -- in this case, 30k and 120k would get you there (30/120 * 10V = 2.5V)
+-  note: using LM4040-3 (or 2v5) is entirely optional (ie for use as external AREF). if used, the values of the input attenuator will need adjustment: ie, the effective range reduces to 0 - 3v0. to compensate, use 110k input resistors instead. the CV inputs are inverting op amps (on the very bottom), so 33/110 * 10V = 3.0V; ditto for lm4040-2v5 -- in this case, 30k and 120k would get you there (30/120 * 10V = 2.5V)
 
 ## **control board:**
 
