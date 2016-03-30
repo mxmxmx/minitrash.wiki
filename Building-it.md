@@ -8,7 +8,7 @@
 
 - **note (or ignore) the pad labelled `zero*`: don't populate it!**
 
-- the op amp labelled `in` is the standard inverting configuration, offset by ~ 1.65V; it serves as an attenuator. as per BOM, `fb` should be 27k (thus `gain = 27k/100k = 0.27`). the inputs are DC coupled.
+- the op amp labelled `in` is the standard inverting configuration, offset by ~ 1.65v; it serves as an attenuator. as per BOM, `fb` should be 27k (thus `gain = 27k/100k = 0.27`). the inputs are DC coupled.
 
 - the divider in that case (`fb` = 27k) should be formed by 47k and 30k, **as shown in the picture**. (ie, ignore the values on the silkscreen). ie: `offset = 1.65v = (27/100 + 1) * V_bias`; `V_bias = 30/(47+30)*3.3v ~ 1.29v`
 
