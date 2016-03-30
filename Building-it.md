@@ -6,7 +6,7 @@
 
 ![](https://c2.staticflickr.com/2/1686/25512060853_022a4afc43_b.jpg)
 
-- **note the pad labelled `zero*` -- nothing needs to go there!**
+- **note (or ignore) the pad labelled `zero*`: don't populate it!**
 
 - the op amp labelled `in` is the standard inverting configuration, offset by ~ 1.65V; it serves as an attenuator. as per BOM, `fb` should be 27k (thus `gain = 27k/100k = 0.27`). the inputs are DC coupled.
 
