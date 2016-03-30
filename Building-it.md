@@ -14,7 +14,7 @@
 
 - the op amp labelled `out` is the standard non-inverting configuration; it serves an an amplifier. as per BOM, `fb` should be 27k, `gnd` 5k6. the outputs are AC-coupled.
 
-- the CV inputs (op amp near the bottom of the board) is the standard inverting configuration, too. in this case, input impedance: 100k; `gain = 33k/100k`. (and see note re AREF below).
+- the CV inputs (op amp near the bottom of the board) is the standard inverting configuration, too. in this case, input impedance: 100k; `gain = 33k/100k`. (and see note re AREF below). the inputs are offset to 3v3/2 via the lm4040-5v0 (33k/100k*5v = 1.65v).
 
 ###bottom side: 
 
@@ -22,7 +22,7 @@
 
 ![](https://c2.staticflickr.com/2/1579/25841824800_7dccdba938_b.jpg)
 
--  note: using LM4040-3 (or 2v5) is entirely **optional** (ie for use as external AREF). if used, the values of the input attenuator will need adjustment, because the effective range reduces to 0 - 3v0. to compensate, use 110k input resistors instead. the CV inputs are inverting op amps (on the very bottom), so `33/110 * 10V = 3.0V`; ditto for lm4040-2v5 -- in this case, 30k and 120k would get you there (`30/120 * 10V = 2.5V`)
+-  note: using LM4040-3 (or 2v5) is entirely **optional** (ie for use as external AREF). if used, the offset will need adjustment, because the effective range reduces to 0 - 3v0. to compensate, use 110k input resistors instead: `33/110 * 5.0v = 1.5v` ; ditto for lm4040-2v5. in this case, 30k and 120k would get you there: `30/120 * 5.0v = 1.25v`.
 
 ## **control board:**
 
