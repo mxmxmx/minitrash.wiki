@@ -8,9 +8,9 @@
 
 - **note (or ignore) the pad labelled `zero*`: don't populate it!**
 
-- the op amp labelled `in` is the standard inverting configuration, offset by ~ 1.65v; it serves as an attenuator. as per BOM, `fb` should be 27k (thus `gain = 27k/100k = 0.27`). the inputs are DC coupled.
+- the op amp labelled `in` is the standard inverting configuration, offset by `~ 1.65v`; it serves as an attenuator. as per BOM, `fb` should be 27k (thus `gain = 27k/100k = 0.27`). the inputs are DC coupled.
 
-- the V_bias divider in that case (`fb` = 27k) should be formed by 47k and 30k, **as shown in the picture**. (ie, ignore the values on the silkscreen). ie: `offset = 1.65v = (27/100 + 1) * V_bias`; `V_bias = 30/(47+30)*3.3v ~ 1.29v`
+- the V_bias divider in that case (`fb` = 27k) should be formed by 47k and 30k, **as shown in the picture**. (ie, ignore the values on the silkscreen). ie: `offset = 1.65v = (27/100 + 1) * V_bias`; `V_bias = 30/(47+30)*3.3v =~ 1.29v`
 
 - the op amp labelled `out` is the standard non-inverting configuration; it serves an an amplifier. as per BOM, `fb` should be 27k, `gnd` 5k6. the outputs are AC-coupled.
 
@@ -22,7 +22,7 @@
 
 ![](https://c2.staticflickr.com/2/1579/25841824800_7dccdba938_b.jpg)
 
--  note: using LM4040-3 (or 2v5) is entirely optional (ie for use as external AREF). if used, the values of the input attenuator will need adjustment: ie, the effective range reduces to 0 - 3v0. to compensate, use 110k input resistors instead. the CV inputs are inverting op amps (on the very bottom), so 33/110 * 10V = 3.0V; ditto for lm4040-2v5 -- in this case, 30k and 120k would get you there (30/120 * 10V = 2.5V)
+-  note: using LM4040-3 (or 2v5) is entirely **optional** (ie for use as external AREF). if used, the values of the input attenuator will need adjustment, because the effective range reduces to 0 - 3v0. to compensate, use 110k input resistors instead. the CV inputs are inverting op amps (on the very bottom), so `33/110 * 10V = 3.0V`; ditto for lm4040-2v5 -- in this case, 30k and 120k would get you there (`30/120 * 10V = 2.5V`)
 
 ## **control board:**
 
