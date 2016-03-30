@@ -2,7 +2,7 @@
 
 ###top side:
 
-- w/ SPI flash **OR** SPI RAM (depending on what it is you want to do), ADP150 regulator, codec, op amps:
+- w/ SPI flash **OR** serial SRAM (depending on what it is you want to do), ADP150 regulator, codec, op amps:
 
 ![](https://c2.staticflickr.com/2/1686/25512060853_022a4afc43_b.jpg)
 
@@ -16,7 +16,7 @@
 
 - the CV inputs (the dual op amp near the bottom of the board) are in the standard inverting configuration, too. in this case, input impedance: 100k; `gain = 33k/100k`(and see the note re AREF below). the inputs are offset to 3v3/2 via the lm4040-5v0 (`33k/100k*5v = 1.65v`).
 
-- as for RAM vs flash: as mentioned, that'll depend on what it is that you want to do: flash (16MB) will be useful for **permanent **storage only (e.g. drum samples); the serial SRAM has far less capacity (1Mbit) - less than 1 sec stereo @ 44k -, but can be written to much faster, suitable for audio buffers (see the [delay](https://github.com/mxmxmx/minitrash/blob/master/soft/minitrash_spi_ram_test/minitrash_spi_ram_test.ino) example).
+- as for RAM vs flash: as mentioned, that'll depend on what it is that you want to do: flash (16MB) will be useful for **permanent** storage only (e.g. drum samples); the serial SRAM has far less capacity (1Mbit) - less than 1 sec stereo @ 44k -, but can be written to much faster, suitable for audio buffers (see the [delay](https://github.com/mxmxmx/minitrash/blob/master/soft/minitrash_spi_ram_test/minitrash_spi_ram_test.ino) example).
 
 
 ###bottom side: 
