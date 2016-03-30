@@ -8,9 +8,9 @@
 
 - **note the pad labelled `zero*` -- nothing needs to go there!**
 
-- the op amp labelled `in` is the standard inverting configuration, offset by ~ 1.65V (= (27/100 + 1) * V_bias); it serves as an attenuator. as per BOM, `fb` should be 27k (thus gain = 27k/100k = 0.27). the inputs are DC coupled.
+- the op amp labelled `in` is the standard inverting configuration, offset by ~ 1.65V; it serves as an attenuator. as per BOM, `fb` should be 27k (thus gain = 27k/100k = 0.27). the inputs are DC coupled.
 
-- the divider (= input bias voltage) should be formed by 47k and 30k, **as shown in the picture**. (ie, ignore the values on the silkscreen). 
+- the divider in that case (`fb` = 27k) should be formed by 47k and 30k, **as shown in the picture**. (ie, ignore the values on the silkscreen). ie: offset = 1.65v = (27/100 + 1) * V_bias; V_bias = 30/(47+30)*3.3v ~ 1.29v
 
 - the op amp labelled `out` is the standard non-inverting configuration; it serves an an amplifier. as per BOM, `fb` should be 27k, `gnd` 5k6. the outputs are AC-coupled.
 
@@ -35,4 +35,3 @@
 ![](https://c2.staticflickr.com/2/1719/26088924056_f7ba1de1ae_b.jpg)
 
 - re switches, the cathode is marked with a `-`.
-
