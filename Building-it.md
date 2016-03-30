@@ -34,4 +34,4 @@
 
 ![](https://c2.staticflickr.com/2/1719/26088924056_f7ba1de1ae_b.jpg)
 
-- re switches, the cathode is marked with a `-`.
+- re illuminated switches, the cathode is marked with a `-`. as noted though, if you don't feel like LEDs, you might as well use non-illuminated buttons.
